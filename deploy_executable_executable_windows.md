@@ -34,11 +34,11 @@ manage: # 管理相关
 - **确保`save`的配置修改正确**
 
 ### 2.1.配置获取方式说明
-- [rcon配置](../qa/rcon.md)
-- [save配置](../qa/save.md)
+- [rcon配置](../qa_rcon.md)
+- [save配置](../qa_save.md)
   - `decode_path`的值,是压缩包解压后所在路径中`sav_cli.exe`文件的路径
   - 请查看其中的**windows**章节
 ## 3.运行
 
 ## 4.如何确认程序是否正常运行
-- [程序运行说明](../qa/pts.md)
+- [程序运行说明](../qa_pts.md)
